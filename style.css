@@ -1,0 +1,343 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #101b36;
+    background: #fff;
+    background-image: url(./Background.png);
+}
+
+header {
+    max-width: 1100px;
+    margin: auto;
+    padding: 25px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #222;
+    font-size: 15px;
+}
+
+nav .contact-btn {
+    background: #218bd0;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 7px;
+}
+
+.menu {
+    display: none;
+    font-size: 25px;
+}
+
+.hero {
+    max-width: 1100px;
+    min-height: 260px;
+    margin: 10px auto 0;
+    border: 2px solid #d4b900;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 35px;
+}
+
+.hero-text {
+    width: 55%;
+}
+
+.hero-text p {
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.hero-text h1 {
+    font-size: 29px;
+    line-height: 1.45;
+    margin-bottom: 20px;
+}
+
+.hero-text .description {
+    font-size: 14px;
+    line-height: 1.6;
+    max-width: 430px;
+}
+
+.hero-image {
+    width: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 300px;
+    object-fit: contain;
+}
+
+.passions {
+    max-width: 1100px;
+    margin: 65px auto;
+    padding: 0 20px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 21px;
+    font-weight: normal;
+    letter-spacing: 1px;
+    margin-bottom: 35px;
+}
+
+h2 b {
+    font-weight: bold;
+}
+
+.passion-cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.passion-card {
+    width: 31%;
+    min-height: 155px;
+    padding: 12px;
+    text-align: center;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+.passion-card img {
+    width: 100%;
+    height: 90px;
+    object-fit: contain;
+}
+
+.passion-card h3 {
+    font-size: 15px;
+    font-weight: normal;
+    margin-bottom: 5px;
+}
+
+.passion-card p {
+    font-size: 11px;
+    color: #444;
+}
+
+.portfolio {
+    max-width: 1100px;
+    margin: 75px auto;
+    padding: 0 20px;
+}
+
+.portfolio-cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.project-card {
+    width: 31%;
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.project-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+}
+
+.contact {
+    max-width: 1100px;
+    margin: 90px auto 0;
+    padding: 25px 20px 60px;
+}
+
+.socials {
+    display: flex;
+    justify-content: center;
+    gap: 65px;
+}
+
+.social-item {
+    text-decoration: none;
+    color: #555;
+    text-align: center;
+}
+
+.social-icon {
+    width: 75px;
+    height: 75px;
+    background: #258bd1;
+    color: white;
+    border-radius: 35% 50% 40% 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    margin-bottom: 15px;
+    transform: rotate(-8deg);
+}
+
+.social-icon i {
+    transform: rotate(8deg);
+}
+
+.social-item p {
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+
+footer {
+    height: 120px;
+    background: #218bd0;
+    clip-path: polygon(0 35%, 12% 15%, 28% 55%, 45% 65%, 65% 25%, 80% 45%, 100% 0, 100% 100%, 0 100%);
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    padding-bottom: 20px;
+    color: white;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 768px) {
+    header {
+        padding: 20px 7%;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .menu {
+        display: block;
+    }
+
+    .hero {
+        width: 90%;
+        margin-top: 10px;
+        border: none;
+        flex-direction: column;
+        padding: 10px 5px;
+    }
+
+    .hero-image {
+        width: 100%;
+        height: 160px;
+        order: 1;
+    }
+
+    .hero-image img {
+        height: 160px;
+    }
+
+    .hero-text {
+        width: 100%;
+        order: 2;
+        padding: 10px 5px;
+    }
+    .hero-text p {
+        font-size: 13px;
+        margin-bottom: 7px;
+    }
+
+    .hero-text h1 {
+        font-size: 19px;
+        line-height: 1.4;
+        margin-bottom: 12px;
+    }
+
+    .hero-text .description {
+        font-size: 11px;
+        line-height: 1.5;
+    }
+
+    .passions {
+        margin: 30px auto 60px;
+        padding: 0 7%;
+    }
+
+    h2 {
+        font-size: 17px;
+        margin-bottom: 25px;
+    }
+
+    .passion-cards {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .passion-card {
+        width: 100%;
+        min-height: 155px;
+        padding: 12px;
+    }
+
+    .portfolio {
+        margin: 60px auto;
+        padding: 0 7%;
+    }
+
+    .portfolio-cards {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .project-card {
+        width: 100%;
+    }
+
+    .project-card img {
+        height: 150px;
+    }
+
+    .contact {
+        margin-top: 60px;
+        padding-bottom: 40px;
+    }
+
+    .socials {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .social-icon {
+        width: 75px;
+        height: 75px;
+    }
+
+    footer {
+        height: 110px;
+        font-size: 13px;
+    }
+}
